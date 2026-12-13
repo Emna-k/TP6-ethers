@@ -1,7 +1,7 @@
 # Compte rendu TP6
 
-**Nom : Emna KORICHI**
-**Classe : ING 4-SSIRFJ-D** 
+
+
 
 ## Objectif
 Utiliser ethers.js avec un réseau local Hardhat pour générer des clés, envoyer une transaction, miner un bloc et calculer des frais.
