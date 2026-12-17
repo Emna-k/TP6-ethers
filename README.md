@@ -1,7 +1,4 @@
-# Compte rendu TP6
-
-
-
+# TP6
 
 ## Objectif
 Utiliser ethers.js avec un réseau local Hardhat pour générer des clés, envoyer une transaction, miner un bloc et calculer des frais.
@@ -55,7 +52,7 @@ Frais en wei : 73500000000000
 Frais en gwei: 73500.0
 Frais en ETH : 0.0000735 
 
-
+************************************************************************************
 
 ## TP7 - Hardhat 3 (dossier TP7)
 
