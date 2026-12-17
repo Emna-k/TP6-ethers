@@ -58,3 +58,18 @@ Frais en ETH : 0.0000735
 
 
 ## TP7 - Hardhat 3 (dossier TP7)
+
+Ce TP met en place un projet **Hardhat 3** pour développer et tester des smart contracts Solidity en local.
+
+### Contrats
+- `Coffre.sol` : chaque utilisateur peut déposer de l'ETH puis retirer son propre solde. Le solde est mis à zéro avant l'envoi, ce qui protège contre la réentrance.
+- `MonJeton.sol` : jeton ERC20 basé sur la bibliothèque OpenZeppelin.
+
+### Tests
+Le fichier `test/Coffre.js` (Mocha, Chai et ethers.js) vérifie qu'un dépôt peut être retiré et qu'un retrait sans solde est refusé.
+
+### Lancer le projet
+    cd TP7
+    npm install
+    npx hardhat build
+    npx hardhat test
